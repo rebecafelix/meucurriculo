@@ -1,0 +1,266 @@
+.menu {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: #6959CD;
+    padding: 15px;
+    z-index: 1000;
+    display: flex;
+    justify-content: center;
+    text-shadow: 2px 2px 5px #6495ED; 
+    letter-spacing: 1px;
+
+}
+
+body {
+    background-color: #6495ED;
+    margin: 0;
+    padding: 0;
+}
+
+.p2 {
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    text-align: center;
+    flex-direction: row;
+    gap: 100px;
+    background-color: #000080;
+    width: 100%;
+    padding-top: 150px;
+    padding-bottom: 50px;
+}
+
+.photo {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    width: 300px;
+    height: 300px;
+}
+
+.photo img {
+     border: 3px solid black;
+}
+
+.photo img{
+    border-radius: 50%;
+}
+
+.texto {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    text-shadow: 2px 2px 5px #333; 
+    letter-spacing: 1px;
+    color: #6959CD;
+}
+
+.pastprojects{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    flex-direction: column;
+    margin-top: 4%;
+    gap: 50px;
+}
+
+.pp {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #6959CD;
+    padding: 40px;
+    height: 20%;
+    width: 20%;
+    border-radius: 5%;
+    transition: 0.3s;
+    text-shadow: 2px 2px 5px #6495ED;
+}
+
+.pp a {
+    color: #000000;
+    text-decoration: none;
+}
+
+.pp:hover {
+    background-color: #483d8b ;
+}
+
+.debi {
+  display: inline-block;
+  border-radius: 20px;
+  overflow: hidden;             
+  box-shadow: 0 8px 15px rgba(0,0,0,0.3);
+}
+
+.debi img {
+  display: block; 
+  width: 500px;              
+}
+
+.debi:hover {
+  transform: scale(1.05);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.4);
+}
+
+.pastcoursesexperiences {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    flex-direction: column;
+    margin-top: 5%;
+    gap: 50px;
+    background-color: #4B0082;
+    padding: 50px;
+}
+
+.pce {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #6959CD;
+    padding: 40px;
+    height: 20%;
+    width: 20%;
+    border-radius: 5%;
+    transition: 0.3s;
+    text-shadow: 2px 2px 5px #6495ED;
+}
+
+.pce a {
+    color: #000000;
+    text-decoration: none;
+}
+
+.pce:hover {
+    background-color: #483d8b ;
+}
+
+.mas {
+  display: inline-block;
+  border-radius: 20px;
+  overflow: hidden;              
+  transition: all 0.3s ease;
+  box-shadow: 0 8px 15px rgba(0,0,0,0.3);
+}
+
+.mas img {
+  display: block;                
+  width: 500px;                  
+}
+
+.mas:hover {
+  transform: scale(1.05);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.4);
+}
+
+.profesionalexperiences {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    flex-direction: column;
+    margin-top: 5%;
+    gap: 50px;
+    background-color: #E0FFFF;
+    padding: 50px;
+    margin: 0;
+}
+
+.pe {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #6959CD;
+    padding: 40px;
+    height: 20%;
+    width: 20%;
+    border-radius: 5%;
+    transition: 0.3s;
+    text-shadow: 2px 2px 5px #6495ED;
+}
+
+.pe a {
+    color: #000000;
+    text-decoration: none;
+}
+
+.pe:hover {
+    background-color: #483d8b ;
+}
+
+.foyos {
+  display: inline-block;
+  border-radius: 20px;
+  overflow: hidden;              
+  transition: all 0.3s ease;
+  box-shadow: 0 8px 15px rgba(0,0,0,0.3);
+}
+
+.foyos img {
+  display: block;                
+  width: 500px;                  
+}
+
+.foyos:hover {
+  transform: scale(1.05);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.4);
+}
+
+.title {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    width: 100%;
+    background-color: #6959CD;
+    text-shadow: 2px 2px 5px #6495ED; 
+    letter-spacing: 1px;
+}
+
+.habilidades {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    flex-direction: column;
+    margin-bottom: 5%;
+}
+
+.linguas {
+    background-color: rgba(0,0,0,0.5);
+    margin-top: 25px;
+    padding: 10px;
+    border-radius: 15px;
+    text-shadow: 2px 2px 5px #6495ED
+}
+
+.prog {
+    background-color: rgba(0,0,0,0.5);
+    margin-top: 25px;
+    padding: 10px;
+    border-radius: 15px;
+    text-shadow: 2px 2px 5px #6495ED
+}
+
+.fotos {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    justify-items: center;
+    text-align: center;
+}
+
+.f1 {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    justify-items: center;
+    text-align: center;
+    width: 200px;
+    height: 200px;
+}

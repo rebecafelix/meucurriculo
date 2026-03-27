@@ -1,0 +1,236 @@
+.menu {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: #6959CD;
+    padding: 15px;
+    z-index: 1000;
+    display: flex;
+    justify-content: center;
+    text-shadow: 2px 2px 5px #6495ED; 
+    letter-spacing: 1px;
+
+}
+
+.menu a {
+    color: #000000;
+    text-decoration: none;
+}
+
+.com{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 8%;
+    margin-bottom: 0;
+    padding: 15px;
+    z-index: 1000;
+    display: flex;
+    justify-content: center;
+    text-shadow: 2px 2px 2px #6495ED; 
+    letter-spacing: 1px;
+    color: #6959CD;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #000080;
+}
+
+.corpo {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    justify-items: center;
+    align-content: center;
+}
+
+.projeto1 {
+    display: flex;
+    flex-direction: column;
+    margin-top: 20px;
+    padding: 40px;
+    background-color: #6495ED;
+    margin-top: 0;
+    gap: 40px;
+    
+}
+
+.fotoprojeto {
+    display: flex;
+    justify-content: center;
+    border-radius: 50%;
+}
+
+.fotoprojeto img {
+    border-radius: 100%;
+    width: 300px;
+}
+
+
+
+.projeto1 h1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-items: center;
+    text-shadow: 2px 2px 2px #333; 
+    letter-spacing: 1px;
+    color: #6959CD;
+    padding: 10px;
+    border-radius: 20px;
+    margin: 40px;
+}
+
+.texto1 {
+    display: flex;
+    justify-content: left;
+    align-items: left;
+    text-align: left;
+    text-shadow: 1px 1px 2px #333; 
+    letter-spacing: 1px;
+    color: #6959CD;
+    padding: 10px;
+    background-color: rgb;
+}
+
+.texto2 {
+    display: flex;
+    justify-content: left;
+    align-items: left;
+    text-align: left;
+    text-shadow: 1px 1px 2px #333; 
+    letter-spacing: 1px;
+    color: #6959CD;
+}
+
+.texto3 {
+    display: flex;
+    justify-content: left;
+    align-items: left;
+    text-align: left;
+    text-shadow: 1px 1px 2px #333; 
+    letter-spacing: 1px;
+    color: #6959CD;
+}
+
+.textos {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    background-color: rgba(0,0,0,0.7);
+    padding: 12px;
+    border-radius: 20px;
+    width: 60%;
+    margin-left: 19%;
+}
+
+.fotoprojeto12 {
+    display: flex;
+    justify-content: center;
+    justify-items: center;
+    border-radius: 100%;
+    width: 410px;
+    height: 360px;
+    margin-left: 35%;
+}
+
+.fotoprojeto12 img {
+    border-radius: 50%;
+}
+
+.projetinho {
+    background-color: #000080;
+    width: 20%;
+    border-radius: 10%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    align-content: center;
+    text-align: center;
+    margin-left: 40%;
+    transition: 0.3s;
+    text-shadow: 2px 2px 5px #6495ED;
+}
+
+.projetinho a {
+    color: #000000;
+    text-decoration: none;
+}
+
+.projetinho:hover {
+    background-color: #483d8b ;
+}
+
+
+.projeto2 {
+    display: flex;
+    flex-direction: column;
+    margin-top: 20px;
+    padding: 40px;
+    background-color: #DCDCDC;
+    margin-top: 0;
+    gap: 40px;
+    
+}
+
+.projeto3 {
+    display: flex;
+    flex-direction: column;
+    margin-top: 20px;
+    padding: 40px;
+    background-color: #4B0082;
+    margin-top: 0;
+    gap: 40px;
+}
+
+.projeto4 {
+    display: flex;
+    flex-direction: column;
+    margin-top: 20px;
+    padding: 40px;
+    background-color: #ADD8E6;
+    margin-top: 0;
+    gap: 40px;
+}
+
+.projeto2 h1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-items: center;
+    text-shadow: 2px 2px 2px #333; 
+    letter-spacing: 1px;
+    color: #6959CD;
+    padding: 10px;
+    border-radius: 20px;
+    margin: 40px;
+}
+
+.projeto3 h1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-items: center;
+    text-shadow: 2px 2px 2px #333; 
+    letter-spacing: 1px;
+    color: #6959CD;
+    padding: 10px;
+    border-radius: 20px;
+    margin: 40px;
+}
+
+.projeto4 h1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-items: center;
+    text-shadow: 2px 2px 2px #333; 
+    letter-spacing: 1px;
+    color: #6959CD;
+    padding: 10px;
+    border-radius: 20px;
+    margin: 40px;
+}
